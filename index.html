@@ -1,0 +1,701 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Casa Fonte da Serra | Abrantes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Paletas escolhidas pelo Bernardo (29/09): Kera (azul noite, creme, areia, caramelo) e Floresta.
+   Cada bloco troca fundo E texto junto, senao o contraste quebra. */
+:root,.p-kera{
+  --noite:#29314A;--noite-2:#343D5A;--creme:#EDE6DC;--creme-2:#E4DACB;--areia:#DECAB0;--caramelo:#AD9367;
+  --tinta:#1F2436;--tinta-2:#4E5366;--rotulo:#7A6440;--linha:rgba(31,36,54,.14);
+  --sobre-noite:#F3EEE6;--sobre-noite-2:#C4C0B8
+}
+.p-floresta{
+  --noite:#102A24;--noite-2:#2F5D50;--creme:#EFE6D6;--creme-2:#E6DAC4;--areia:#D9C9A3;--caramelo:#9E8B5A;
+  --tinta:#1B211E;--tinta-2:#4B524E;--rotulo:#6C5E36;--linha:rgba(27,33,30,.14);
+  --sobre-noite:#EFE6D6;--sobre-noite-2:#B9C2BB
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--creme);color:var(--tinta);font-size:16px;line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+.serif{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;letter-spacing:-.015em}
+.wrap{width:min(1200px,100% - 40px);margin:0 auto}
+.rotulo{font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--rotulo)}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:9px 20px;border-radius:999px;font-size:.8rem;font-weight:600;letter-spacing:.01em;transition:background .25s,color .25s,transform .25s,border-color .25s;white-space:nowrap}
+.pill:hover{transform:translateY(-1px)}
+.pill.cheio{background:var(--noite);color:var(--sobre-noite)}
+.pill.cheio:hover{background:var(--noite-2)}
+.pill.areia{background:var(--areia);color:var(--tinta)}
+.pill.areia:hover{background:#fff}
+.pill.contorno{border:1px solid currentColor}
+.pill svg{width:15px;height:15px;flex:none}
+
+/* ---------- menu flutuante ---------- */
+.menu{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:20;width:min(1180px,100% - 24px);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 20px;border-radius:999px;background:rgba(255,255,255,.12);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);border:1px solid rgba(255,255,255,.22);color:#fff;transition:background .35s,color .35s,border-color .35s}
+.menu.solido{background:rgba(237,230,220,.9);color:var(--tinta);border-color:var(--linha)}
+.p-floresta .menu.solido{background:rgba(239,230,214,.9)}
+.menu .marca{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.12rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.menu nav{display:flex;gap:26px;font-size:.84rem;font-weight:500}
+.menu nav a{opacity:.85}.menu nav a:hover{opacity:1}
+.menu .dir{display:flex;align-items:center;gap:6px;flex:none}
+.idiomas{display:flex;border:1px solid currentColor;border-radius:999px;padding:2px;opacity:.9}
+.idiomas button{font-size:.68rem;font-weight:700;padding:5px 9px;border-radius:999px;letter-spacing:.06em}
+.idiomas button.on{background:currentColor}
+.idiomas button.on span{color:var(--creme)}
+.menu:not(.solido) .idiomas button.on span{color:#1c1c1c}
+.idiomas button{display:flex;align-items:center;gap:5px}
+.bandeira{width:15px;height:15px;border-radius:50%;flex:none;background-size:cover;background-position:center;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
+.f-pt{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20'%3E%3Crect width='12' height='20' fill='%23046A38'/%3E%3Crect x='12' width='18' height='20' fill='%23DA291C'/%3E%3Ccircle cx='12' cy='10' r='4.4' fill='%23FFE900'/%3E%3Ccircle cx='12' cy='10' r='2.8' fill='%23DA291C'/%3E%3Crect x='10.7' y='8.4' width='2.6' height='3.4' rx='.9' fill='%23fff'/%3E%3C/svg%3E");background-position:38% center}.f-br{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 20'%3E%3Crect width='28' height='20' fill='%23009C3B'/%3E%3Cpath d='M14 2 26 10 14 18 2 10z' fill='%23FFDF00'/%3E%3Ccircle cx='14' cy='10' r='4.6' fill='%23002776'/%3E%3C/svg%3E")}.f-es{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20'%3E%3Crect width='30' height='20' fill='%23AA151B'/%3E%3Crect y='5' width='30' height='10' fill='%23F1BF00'/%3E%3C/svg%3E")}.f-en{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 30'%3E%3Crect width='60' height='30' fill='%23012169'/%3E%3Cpath d='M0 0 60 30M60 0 0 30' stroke='%23fff' stroke-width='6'/%3E%3Cpath d='M0 0 60 30M60 0 0 30' stroke='%23C8102E' stroke-width='2'/%3E%3Cpath d='M30 0v30M0 15h60' stroke='%23fff' stroke-width='10'/%3E%3Cpath d='M30 0v30M0 15h60' stroke='%23C8102E' stroke-width='6'/%3E%3C/svg%3E")}
+@media(max-width:560px){.idiomas button span{display:none}.idiomas button{padding:5px}}
+.menu .pill{padding:8px 16px}
+
+/* ---------- capa ---------- */
+.capa{position:relative;margin:10px;border-radius:28px;overflow:hidden;min-height:calc(100svh - 20px);display:flex;align-items:flex-end;background:linear-gradient(140deg,var(--noite),var(--noite-2));color:#fff}
+.capa>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.06);transition:transform 2.4s cubic-bezier(.2,.7,.2,1)}
+.capa.pronta>img{transform:scale(1)}
+.capa::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,10,16,.72) 0%,rgba(8,10,16,.48) 38%,rgba(8,10,16,.12) 68%,rgba(8,10,16,0) 100%),linear-gradient(180deg,rgba(8,10,16,.45) 0%,rgba(8,10,16,0) 22%,rgba(8,10,16,.22) 55%,rgba(8,10,16,.86) 100%)}
+.capa .conteudo{position:relative;z-index:1;width:100%;padding:96px clamp(20px,4vw,56px) 88px;display:grid;grid-template-columns:1fr auto;gap:32px;align-items:end}
+.capa .chip{display:inline-flex;gap:8px;align-items:center;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.14);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.25)}
+.capa h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;font-size:clamp(2.1rem,4.6vw,4.6rem);line-height:1.02;letter-spacing:-.03em;max-width:17ch;margin:18px 0 18px;text-shadow:0 2px 24px rgba(0,0,0,.5)}
+.capa p.sobre{max-width:46ch;font-size:clamp(.98rem,1.3vw,1.1rem);color:#fff;text-shadow:0 1px 14px rgba(0,0,0,.55)}
+.capa .acoes{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.capa .pill.contorno{color:#fff;border-color:rgba(255,255,255,.6)}
+.vidro{width:300px;padding:20px 22px;border-radius:20px;background:rgba(255,255,255,.13);backdrop-filter:blur(18px) saturate(1.2);-webkit-backdrop-filter:blur(18px) saturate(1.2);border:1px solid rgba(255,255,255,.24)}
+.vidro h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;font-size:1.25rem;margin-bottom:12px}
+.vidro ul{list-style:none;display:grid;gap:9px;font-size:.88rem}
+.vidro li{display:flex;gap:10px;align-items:flex-start}
+.vidro li svg{width:16px;height:16px;flex:none;margin-top:3px;color:var(--areia)}
+.descer{position:absolute;left:50%;bottom:84px;transform:translateX(-50%);z-index:1;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.45);display:grid;place-items:center;color:#fff;animation:quica 2.4s ease-in-out infinite}
+.descer svg{width:16px;height:16px}
+@keyframes quica{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,6px)}}
+
+/* ---------- blocos ---------- */
+section{position:relative}
+.bloco{padding:clamp(72px,10vw,128px) 0}
+.cab{display:grid;gap:14px;max-width:760px}
+.cab h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;font-size:clamp(2rem,4.4vw,3.5rem);line-height:1.02;letter-spacing:-.025em}
+.cab p{color:var(--tinta-2);font-size:1.02rem;max-width:58ch}
+
+/* manifesto + 3 pontos */
+.pontos{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,44px);margin-top:clamp(40px,6vw,72px)}
+.ponto{border-top:1px solid var(--linha);padding-top:22px}
+.ponto .n{font-family:"Cormorant Garamond",Georgia,serif;font-size:2.4rem;line-height:1;color:var(--caramelo);font-weight:300}
+.ponto h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;font-size:1.4rem;line-height:1.15;margin:16px 0 10px}
+.ponto p{color:var(--tinta-2);font-size:.96rem}
+
+/* galeria em mosaico */
+.fotos{background:var(--creme-2)}
+.mosaico{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(150px,17vw,230px);gap:12px;margin-top:clamp(36px,5vw,56px)}
+.mosaico button{position:relative;overflow:hidden;border-radius:18px;background:var(--areia)}
+.mosaico button:first-child{grid-column:span 2;grid-row:span 2}
+.mosaico img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1),opacity .6s}
+.mosaico button:nth-child(2):last-child{grid-column:span 2;grid-row:span 2}.mosaico button:nth-child(2):nth-last-child(2),.mosaico button:nth-child(3):last-child,.mosaico button:nth-child(4):last-child,.mosaico button:nth-child(6):nth-last-child(2),.mosaico button:nth-child(7):last-child{grid-column:span 2}.mosaico button:nth-child(6):last-child{display:none}.mosaico button:hover img{transform:scale(1.04)}
+.mosaico .mais{position:absolute;right:12px;bottom:12px;font-size:.72rem;font-weight:700;letter-spacing:.06em;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.88);color:var(--tinta)}
+
+/* regiao: bloco escuro arredondado */
+.escuro{margin:0 10px;border-radius:28px;background:var(--noite);color:var(--sobre-noite)}
+.escuro .rotulo{color:var(--areia)}
+.escuro .cab p{color:var(--sobre-noite-2)}
+.regiao-grade{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,72px);align-items:start;margin-top:clamp(36px,5vw,56px)}
+.lugares{list-style:none;border-top:1px solid rgba(255,255,255,.14)}
+.lugar{border-bottom:1px solid rgba(255,255,255,.14)}
+.lugar button{width:100%;display:grid;grid-template-columns:44px 1fr 22px;gap:14px;align-items:center;text-align:left;padding:20px 0}
+.lugar .n{font-family:"Cormorant Garamond",Georgia,serif;color:var(--areia);font-size:1.05rem}
+.lugar .nome{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(1.2rem,2vw,1.55rem);font-weight:300}
+.lugar .mais{width:22px;height:22px;border-radius:50%;border:1px solid rgba(255,255,255,.35);display:grid;place-items:center;transition:transform .3s}
+.lugar .mais svg{width:11px;height:11px}
+.lugar.aberto .mais{transform:rotate(45deg)}
+.lugar .txt{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s ease}
+.lugar.aberto .txt{grid-template-rows:1fr}
+.lugar .txt>div{overflow:hidden}
+.lugar .txt p{padding:0 0 22px 58px;color:var(--sobre-noite-2);max-width:52ch}
+.nota{margin-top:24px;font-size:.92rem;color:var(--sobre-noite-2);display:flex;gap:10px}
+.nota svg{width:16px;height:16px;flex:none;margin-top:4px;color:var(--areia)}
+.mapa{position:sticky;top:96px;border-radius:20px;overflow:hidden;aspect-ratio:4/4.4;background:var(--noite-2)}
+.mapa iframe{width:100%;height:100%;border:0;display:block;filter:grayscale(.35) contrast(1.05)}
+.mapa a{position:absolute;left:12px;bottom:12px}
+
+/* reserva: consulta que vira mensagem pronta */
+.reserva-grade{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.passos{list-style:none;display:grid;gap:18px;margin-top:30px}
+.passos li{display:grid;grid-template-columns:34px 1fr;gap:14px;align-items:start;font-size:.96rem;color:var(--tinta-2)}
+.passos b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--areia);color:var(--tinta);font-weight:700;font-size:.85rem}
+.consulta{background:#fff;border-radius:24px;padding:clamp(22px,3vw,34px);box-shadow:0 1px 0 rgba(31,36,54,.05),0 30px 60px -34px rgba(31,36,54,.35)}
+.consulta h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;font-size:1.6rem;margin-bottom:20px}
+.campos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.campo{display:grid;gap:6px;border:1px solid var(--linha);border-radius:14px;padding:10px 14px;transition:border-color .2s}
+.campo:focus-within{border-color:var(--caramelo)}
+.campo label{font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--rotulo)}
+.campo input,.campo textarea{border:0;outline:0;font:inherit;font-size:.98rem;color:var(--tinta);background:transparent;width:100%}
+.campo textarea{resize:none;min-height:54px}
+.largo{grid-column:1/-1}
+.contador{display:flex;align-items:center;justify-content:space-between}
+.contador div{display:flex;align-items:center;gap:12px}
+.contador button{width:30px;height:30px;border-radius:50%;border:1px solid var(--linha);font-size:1rem;line-height:1}
+.contador output{min-width:18px;text-align:center;font-weight:700}
+.consulta .enviar{margin-top:18px;width:100%;justify-content:center;padding:13px 20px;font-size:.88rem}
+.consulta .aviso{margin-top:12px;font-size:.8rem;color:var(--tinta-2);text-align:center}
+
+/* contato e fim */
+.contatos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:clamp(36px,5vw,56px)}
+.contato-item{background:#fff;border-radius:20px;padding:22px 24px;display:grid;gap:6px;align-content:start;transition:transform .3s,box-shadow .3s;min-width:0}
+.contato-item:hover{transform:translateY(-2px);box-shadow:0 24px 40px -30px rgba(31,36,54,.4)}
+.contato-item .rotulo{font-size:.66rem}
+.contato-item span{font-size:1rem;font-weight:600;overflow-wrap:anywhere}
+.fim{margin:0 10px 10px;border-radius:28px;overflow:hidden;position:relative;color:#fff;background:var(--noite);text-align:center}
+.fim img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45}
+.fim .wrap{position:relative;padding:clamp(80px,12vw,150px) 0}
+.fim h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;font-size:clamp(2.2rem,5.4vw,4.4rem);line-height:1;letter-spacing:-.03em;max-width:16ch;margin:0 auto 26px}
+footer{padding:26px 0 110px;font-size:.78rem;color:var(--tinta-2)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* faixa da demonstracao: discreta, sempre visivel */
+.demo{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:30;width:min(720px,100% - 24px);display:flex;align-items:center;justify-content:space-between;gap:14px;padding:8px 8px 8px 18px;border-radius:999px;background:rgba(20,22,30,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:#fff;font-size:.8rem;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.demo span{min-width:0}
+.demo .pill{background:var(--areia);color:#1c1c1c;flex:none}
+
+/* visor de fotos */
+.visor{position:fixed;inset:0;z-index:40;background:rgba(12,13,18,.94);display:none;align-items:center;justify-content:center}
+.visor.on{display:flex}
+.visor img{max-width:min(1400px,92vw);max-height:84vh;border-radius:14px;object-fit:contain}
+.visor button{position:absolute;color:#fff;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.3);display:grid;place-items:center}
+.visor button svg{width:18px;height:18px}
+.visor .fechar{top:18px;right:18px}.visor .ant{left:18px}.visor .prox{right:18px}
+.visor .conta{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);color:rgba(255,255,255,.75);font-size:.8rem;letter-spacing:.1em}
+
+.hide{display:none!important}
+/* entrada: bloco translada, texto nunca nasce transparente */
+.rv{transform:translateY(26px);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{transform:none}
+
+@media (max-width:960px){
+  .menu nav{display:none}
+  .capa .conteudo{grid-template-columns:1fr}
+  .vidro{width:100%;max-width:420px}
+  .regiao-grade,.reserva-grade{grid-template-columns:1fr}
+  .mapa{position:relative;top:0;aspect-ratio:16/11}
+  .pontos{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .menu{padding-left:16px}
+  .menu .reservar{display:none}
+  .capa{margin:6px;border-radius:22px;min-height:calc(100svh - 12px)}
+  .vidro{display:none}
+  .escuro,.fim{margin-left:6px;margin-right:6px;border-radius:22px}
+  .mosaico{grid-template-columns:1fr 1fr;grid-auto-rows:150px}
+  .campos{grid-template-columns:1fr}
+  .demo{font-size:.72rem}
+  .descer{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv{transition:none;transform:none}
+  .capa>img{transition:none;transform:none}
+  .descer{animation:none}
+}
+.nota-fotos{margin-top:10px;font-size:.85rem;opacity:.7}.nota-fotos:empty{display:none}
+</style>
+<!-- 20/11: capa limpa e movimento (pedido do Bernardo: demo sem motion nao agrega valor) -->
+<style id="lab-motion">
+@keyframes labKb{from{transform:scale(1.02) translate3d(0,0,0)}to{transform:scale(1.12) translate3d(-1.4%,-1.6%,0)}}
+@keyframes labSobe{from{opacity:0;transform:translateY(38px);filter:blur(12px)}to{opacity:1;transform:none;filter:none}}
+@keyframes labLinha{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes labBrilho{from{transform:translateX(-130%) skewX(-18deg)}to{transform:translateX(230%) skewX(-18deg)}}
+.capa{margin:0;border-radius:0 0 34px 34px;min-height:100svh;align-items:center}
+.capa.pronta>img{animation:labKb 30s ease-in-out 2.4s infinite alternate}
+.capa::after{background:radial-gradient(120% 90% at 50% 55%,rgba(8,10,16,.18) 0%,rgba(8,10,16,.62) 100%),linear-gradient(180deg,rgba(8,10,16,.5) 0%,rgba(8,10,16,0) 26%,rgba(8,10,16,.1) 60%,rgba(8,10,16,.78) 100%)}
+.capa .conteudo{grid-template-columns:1fr;justify-items:center;text-align:center;padding:120px clamp(20px,5vw,64px) 110px;will-change:transform,opacity}
+.capa .conteudo>div{display:flex;flex-direction:column;align-items:center}
+.capa .sobre,.capa .vidro{display:none}
+.capa .chip{animation:labSobe .9s cubic-bezier(.2,.7,.2,1) .15s both}
+.capa h1{max-width:none;margin:26px 0 0;font-size:clamp(2.9rem,9.2vw,8.4rem);line-height:.94;letter-spacing:-.045em;font-weight:300;text-wrap:balance;animation:labSobe 1.25s cubic-bezier(.2,.7,.2,1) .3s both}
+.capa h1 .lab-sub{display:block;margin:30px auto 0;max-width:34ch;font-family:Manrope,system-ui,sans-serif;font-size:clamp(.98rem,1.45vw,1.22rem);line-height:1.5;letter-spacing:.01em;font-weight:500;opacity:.94;text-wrap:balance}
+.capa h1 .lab-sub::before{content:"";display:block;width:64px;height:1px;margin:0 auto 22px;background:rgba(255,255,255,.7);transform-origin:50% 50%;animation:labLinha 1.1s cubic-bezier(.2,.7,.2,1) 1s both}
+.capa .acoes{justify-content:center;margin-top:38px;animation:labSobe 1s cubic-bezier(.2,.7,.2,1) .85s both}
+.capa .acoes .pill{padding:14px 28px;font-size:.92rem}
+.rv{transition:transform .95s cubic-bezier(.2,.7,.2,1),opacity .95s ease,filter .95s ease}
+.capa.pronta~section .rv{opacity:0;filter:blur(8px)}
+.capa.pronta~section .rv.in{opacity:1;filter:none}
+.pontos .rv:nth-child(2),.lugares .rv:nth-child(2),.passos .rv:nth-child(2){transition-delay:.12s}
+.pontos .rv:nth-child(3),.lugares .rv:nth-child(3),.passos .rv:nth-child(3){transition-delay:.24s}
+.lugares .rv:nth-child(4){transition-delay:.36s}
+.bloco h2{font-size:clamp(2rem,4.4vw,3.6rem);line-height:1.02;letter-spacing:-.03em}
+.ponto .n{font-size:clamp(2.4rem,4vw,3.4rem)}
+.mosaico button{transform:translateZ(0);transition:transform .7s cubic-bezier(.2,.7,.2,1),box-shadow .7s}
+.mosaico button:hover{transform:translateY(-6px);box-shadow:0 26px 44px -22px rgba(0,0,0,.45)}
+.mosaico button:hover img{transform:scale(1.07)}
+.pill.areia{position:relative;overflow:hidden}
+.pill.areia::after{content:"";position:absolute;top:0;bottom:0;left:0;width:38%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transform:translateX(-130%) skewX(-18deg)}
+.pill.areia:hover::after{animation:labBrilho .9s ease}
+.pill svg{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.pill:hover svg{transform:translateX(4px)}
+#lab-barra{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#DECAB0,#fff);z-index:60;pointer-events:none}
+@media (max-width:640px){.capa h1{font-size:clamp(2.7rem,13.5vw,4.4rem)}.capa .conteudo{padding:104px 20px 120px}}
+@media (prefers-reduced-motion:reduce){.capa.pronta>img,.capa .chip,.capa h1,.capa .acoes,.capa h1 .lab-sub::before{animation:none}.capa.pronta~section .rv{opacity:1;filter:none}}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var barra=document.createElement('div');barra.id='lab-barra';document.body.appendChild(barra);
+  var capa=document.querySelector('.capa'),cont=capa&&capa.querySelector('.conteudo'),h1=capa&&capa.querySelector('h1');
+  var reduz=window.matchMedia('(prefers-reduced-motion:reduce)').matches,tick=false,mexendo=false;
+  function titulo(){
+    if(!h1||mexendo||h1.querySelector('.lab-sub'))return;
+    var t=h1.textContent.trim(),i=t.indexOf('. ');
+    if(i<0){if(t.length>26)h1.style.fontSize='clamp(2.3rem,5.6vw,5rem)';return;}
+    mexendo=true;h1.textContent=t.slice(0,i);
+    var s=document.createElement('span');s.className='lab-sub';s.textContent=t.slice(i+2);h1.appendChild(s);mexendo=false;
+  }
+  if(h1){new MutationObserver(titulo).observe(h1,{childList:true,characterData:true,subtree:true});titulo();setTimeout(titulo,60);}
+  function rolar(){tick=false;var y=window.scrollY,t=document.documentElement.scrollHeight-window.innerHeight;barra.style.transform='scaleX('+(t>0?y/t:0)+')';
+    if(cont&&!reduz&&y<window.innerHeight){cont.style.transform='translateY('+(y*0.18)+'px)';cont.style.opacity=String(Math.max(0,1-y/(window.innerHeight*0.8)));}}
+  window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(rolar);}},{passive:true});rolar();
+});
+</script>
+
+<style id="v2-polimento">
+/* v2 (28/11): pinhal e rio de Abrantes. Fundo osso frio, verde fundo, ambar como acento. Texto de leitura nasce solido. */
+.p-floresta{--noite:#14302A;--noite-2:#24473E;--creme:#F1F2ED;--creme-2:#E3E7DE;--areia:#E2B96A;--caramelo:#B8892F;--tinta:#18201C;--tinta-2:#46514B;--rotulo:#7A5A1E;--linha:rgba(24,32,28,.14);--sobre-noite:#EEF1EC;--sobre-noite-2:#B7C3BB}
+.p-floresta .menu.solido{background:rgba(241,242,237,.92)}
+.menu:not(.solido){background:rgba(12,28,24,.62)}
+.ponto .n{color:var(--rotulo)}
+.capa h1,.cab h2,.fim h2,.ponto h3,.vidro h3,.lugar .nome,.consulta h3,.menu .marca{font-weight:500;letter-spacing:-.01em}
+.capa h1{font-size:clamp(3.1rem,10vw,9rem);line-height:.92}
+.bloco h2{font-size:clamp(2.3rem,5vw,4rem);line-height:1}
+.ponto .n{font-weight:500}
+/* nada de texto transparente ao entrar: o bloco so sobe */
+.capa.pronta~section .rv{opacity:1!important;filter:none!important}
+/* fita de fotos: as fotos sao em pe e ficam inteiras */
+.mosaico{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:clamp(240px,27vw,360px);grid-auto-rows:auto;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;scrollbar-width:none;overscroll-behavior-x:contain}
+.mosaico::-webkit-scrollbar{display:none}
+.mosaico button,.mosaico button:first-child,.mosaico button:nth-child(n){grid-column:auto!important;grid-row:auto!important;display:block!important;aspect-ratio:9/16;scroll-snap-align:start;border-radius:18px}
+.mosaico button:hover{transform:translateY(-4px)}
+.fotos .wrap{overflow:visible}
+/* fotos que abrem como janela ao entrar na tela */
+.revela{clip-path:inset(12% 8% 0 8% round 18px);transition:clip-path 1.2s cubic-bezier(.16,1,.3,1),transform .7s}
+.revela img{transform:scale(1.12);transition:transform 1.5s cubic-bezier(.16,1,.3,1)!important}
+.revela.in{clip-path:inset(0 0 0 0 round 18px)}
+.revela.in img{transform:none}
+/* janela para o rio: abre de uma faixa ate quase a tela inteira enquanto passa */
+.janela{padding:0 10px}
+.vidro-janela{height:min(78svh,720px);border-radius:28px;overflow:hidden;background:var(--noite)}
+.vidro-janela img{width:100%;height:100%;object-fit:cover;object-position:center 55%}
+@supports (animation-timeline: view()){
+  @media (prefers-reduced-motion:no-preference){
+    .vidro-janela.revela,.vidro-janela.revela.in{transition:none;clip-path:none;animation:abreJanela linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
+    .vidro-janela.revela img,.vidro-janela.revela.in img{transition:none!important;animation:aproxima linear both;animation-timeline:view();animation-range:entry 0% exit 100%}
+    @keyframes abreJanela{from{clip-path:inset(0 30% 0 30% round 200px)}to{clip-path:inset(0 0 0 0 round 28px)}}
+    @keyframes aproxima{from{transform:scale(1.25)}to{transform:scale(1)}}
+  }
+}
+.setas-fita{display:flex;gap:8px;justify-content:flex-end;margin-top:4px}.setas-fita button{width:46px;height:46px;border-radius:50%;border:1px solid var(--linha);background:#fff;display:grid;place-items:center}.setas-fita svg{width:18px;height:18px}
+@media (hover:none){.setas-fita{display:none}}
+@media (max-width:640px){.mosaico{grid-auto-columns:72vw}.vidro-janela{height:64svh;border-radius:22px}.janela{padding:0 6px}}
+@media (prefers-reduced-motion:reduce){.revela,.revela img{clip-path:none!important;transform:none!important;transition:none!important}}
+</style>
+
+<style id="v3-video">
+/* 28/11: o video que a Rosa mandou entra no site. Inteiro so carrega ao tocar; na capa do celular, 7 s do rio em loop, mudo. */
+.video-casa{padding-top:clamp(72px,10vw,120px)}
+.video-grade{display:grid;grid-template-columns:1fr auto;gap:clamp(28px,5vw,80px);align-items:center}
+.video-casa .dur{font-size:.85rem;font-weight:700;letter-spacing:.12em;color:var(--rotulo)}
+.moldura{width:min(380px,100%);aspect-ratio:9/16;border-radius:26px;overflow:hidden;background:var(--noite);box-shadow:0 40px 70px -40px rgba(20,48,42,.6)}
+.moldura video{width:100%;height:100%;object-fit:cover;display:block;background:var(--noite)}
+.capa>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media (max-width:760px){.video-grade{grid-template-columns:1fr}.moldura{width:100%;max-height:82svh;margin:0 auto}}
+
+/* v4 (28/11): capa com 3 imagens em crossfade lento; regiao com paisagens; titulos sem palavra sozinha */
+.capa>img.slide{opacity:0;transition:opacity 2s ease}
+.capa>img.slide.on{opacity:1}
+.capa.pronta>img{animation-duration:40s}
+h1,h2,h3,.ponto h3,.lugar .nome{text-wrap:balance}
+p,.lugar .txt p{text-wrap:pretty}
+.paisagens{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:14px;margin-top:clamp(32px,5vw,52px)}
+.paisagens figure{margin:0}
+.paisagens .ft{border-radius:18px;overflow:hidden;aspect-ratio:4/5;background:var(--noite-2)}
+.paisagens figure:first-child .ft{aspect-ratio:auto;height:100%;min-height:100%}
+.paisagens figure:first-child{display:grid;grid-template-rows:1fr auto}
+.paisagens img{width:100%;height:100%;object-fit:cover}
+.paisagens figcaption{margin-top:10px;font-size:.9rem;font-weight:600;color:var(--sobre-noite)}
+.bloco{padding:clamp(64px,9vw,112px) 0}
+.video-casa{padding-top:clamp(56px,8vw,96px)}
+@media (max-width:760px){
+  .paisagens{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78vw;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-right:-20px;padding-right:20px}
+  .paisagens::-webkit-scrollbar{display:none}
+  .paisagens figure{scroll-snap-align:start}
+  .paisagens figure:first-child .ft{aspect-ratio:4/5;height:auto}
+}
+@media (prefers-reduced-motion:reduce){.capa>img.slide{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="menu" id="menu">
+  <div class="marca">Casa Fonte da Serra</div>
+  <nav><a href="#fotos" data-i="m_fotos"></a><a href="#regiao" data-i="m_regiao"></a><a href="#reserva" data-i="m_reserva"></a><a href="#contato" data-i="m_contato"></a></nav>
+  <div class="dir">
+    <div class="idiomas"><button type="button" data-l="pt" aria-label="Português"><i class="bandeira f-pt"></i><span>PT</span></button><button type="button" data-l="en" aria-label="English"><i class="bandeira f-en"></i><span>EN</span></button><button type="button" data-l="es" aria-label="Español"><i class="bandeira f-es"></i><span>ES</span></button></div>
+    <a class="pill areia reservar" href="#reserva" data-i="cta"></a>
+  </div>
+</header>
+
+<section class="capa" id="topo">
+  <img src="fotos/capa-lago.jpg" alt="Casa Fonte da Serra" class="" fetchpriority="high" style="object-position:center 35%">
+  <div class="conteudo">
+    <div>
+      <span class="chip">Alojamento local <span aria-hidden="true">&middot;</span> Abrantes</span>
+      <h1 data-i="tagline"></h1>
+      <p class="sobre" data-i="sobre"></p>
+      <div class="acoes">
+        <a class="pill areia" href="#reserva"><span data-i="cta"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="pill contorno" href="#fotos" data-i="ver_fotos"></a>
+      </div>
+    </div>
+    <aside class="vidro">
+      <h3 data-i="v_titulo"></h3>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12l5 5L20 6"/></svg><span data-i="v1"></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12l5 5L20 6"/></svg><span data-i="v2"></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12l5 5L20 6"/></svg><span data-i="v3"></span></li>
+      </ul>
+    </aside>
+  </div>
+  <a class="descer" href="#estadia" aria-label="descer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+</section>
+
+<section class="bloco" id="estadia"><div class="wrap">
+  <div class="cab rv">
+    <span class="rotulo" data-i="t_exp"></span>
+    <h2 data-i="h_exp"></h2>
+  </div>
+  <div class="pontos">
+    <div class="ponto rv"><div class="n">01</div><h3 data-i="exp0t"></h3><p data-i="exp0x"></p></div>
+    <div class="ponto rv"><div class="n">02</div><h3 data-i="exp1t"></h3><p data-i="exp1x"></p></div>
+    <div class="ponto rv"><div class="n">03</div><h3 data-i="exp2t"></h3><p data-i="exp2x"></p></div>
+  </div>
+</div></section>
+
+<section class="bloco video-casa" id="video"><div class="wrap video-grade">
+  <div class="cab rv">
+    <h2 data-i="h_video"></h2>
+    <p data-i="s_video"></p>
+    <p class="dur">2:08</p>
+  </div>
+  <div class="moldura rv">
+    <video id="filme" controls playsinline preload="none" poster="video/video-poster.jpg">
+      <source src="video/casa-fonte-da-serra-video.mp4" type="video/mp4">
+    </video>
+  </div>
+</div></section>
+
+<section class="bloco fotos " id="fotos"><div class="wrap">
+  <div class="cab rv">
+    <span class="rotulo" data-i="t_gal"></span>
+    <h2 data-i="h_gal"></h2>
+    <p class="nota-fotos" data-i="nota_fotos"></p>
+  </div>
+  <div class="mosaico rv" id="mosaico"></div>
+</div></section>
+
+<section class="bloco escuro" id="regiao"><div class="wrap">
+  <div class="cab rv">
+    <span class="rotulo" data-i="t_regiao"></span>
+    <h2 data-i="h_regiao"></h2>
+    <p data-i="s_regiao"></p>
+  </div>
+  <div class="paisagens rv">
+    <figure><div class="ft revela"><img src="fotos/regiao-castelo-abrantes.jpg" alt="Castelo de Abrantes" loading="lazy"></div><figcaption>Castelo de Abrantes</figcaption></figure>
+    <figure><div class="ft revela"><img src="fotos/regiao-tejo-abrantes.jpg" alt="Rio Tejo em Abrantes" loading="lazy"></div><figcaption data-i="leg_tejo"></figcaption></figure>
+    <figure><div class="ft revela"><img src="fotos/regiao-tomar.jpg" alt="Tomar" loading="lazy"></div><figcaption>Tomar</figcaption></figure>
+  </div>
+  <div class="regiao-grade">
+    <div class="rv">
+      <ul class="lugares" id="lugares"></ul>
+      <p class="nota hide" id="nota"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span></span></p>
+    </div>
+    <div class="mapa rv">
+      <iframe id="mapaFrame" src="https://maps.google.com/maps?q=Casa%20Fonte%20da%20Serra%20Abrantes%2C%20Portugal&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="mapa"></iframe>
+      <a class="pill areia" href="https://www.google.com/maps/search/?api=1&amp;query=Casa%20Fonte%20da%20Serra%20Abrantes%2C%20Portugal" target="_blank" rel="noopener" data-i="ver_mapa"></a>
+    </div>
+  </div>
+</div></section>
+
+<section class="bloco" id="reserva"><div class="wrap reserva-grade">
+  <div class="rv">
+    <div class="cab">
+      <span class="rotulo" data-i="t_res"></span>
+      <h2 data-i="h_res"></h2>
+      <p data-i="s_res"></p>
+    </div>
+    <ol class="passos">
+      <li><b>1</b><span data-i="p1"></span></li>
+      <li><b>2</b><span data-i="p2"></span></li>
+      <li><b>3</b><span data-i="p3"></span></li>
+    </ol>
+  </div>
+  <form class="consulta rv" id="consulta">
+    <h3 data-i="f_titulo"></h3>
+    <div class="campos">
+      <div class="campo"><label for="chegada" data-i="f_chegada"></label><input type="date" id="chegada" required></div>
+      <div class="campo"><label for="saida" data-i="f_saida"></label><input type="date" id="saida" required></div>
+      <div class="campo largo contador"><label data-i="f_hospedes"></label><div><button type="button" id="menos" aria-label="-">&minus;</button><output id="qtd">2</output><button type="button" id="mais" aria-label="+">+</button></div></div>
+      <div class="campo largo"><label for="obs" data-i="f_obs"></label><textarea id="obs" rows="2"></textarea></div>
+    </div>
+    <button class="pill cheio enviar" type="submit"><span data-i="f_enviar"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    <p class="aviso" data-i="f_aviso"></p>
+  </form>
+</div></section>
+
+<section class="bloco" id="contato" style="padding-top:0"><div class="wrap">
+  <div class="cab rv">
+    <span class="rotulo" data-i="t_contato"></span>
+    <h2 data-i="h_contato"></h2>
+  </div>
+  <div class="contatos rv">
+    <a class="contato-item" href="https://www.google.com/maps/search/?api=1&amp;query=Casa%20Fonte%20da%20Serra%20Abrantes%2C%20Portugal" target="_blank" rel="noopener"><span class="rotulo" data-i="t_end"></span><span>Abrantes, Portugal</span></a>
+    <a class="contato-item" href="https://wa.me/351916871805" id="ctTel"><span class="rotulo" data-i="t_tel"></span><span>916871805</span></a>
+    <a class="contato-item" href="mailto:engenhariaemmovimento.adm@gmail.com" id="ctMail"><span class="rotulo">Email</span><span>engenhariaemmovimento.adm@gmail.com</span></a>
+    <a class="contato-item hide" href="#" target="_blank" rel="noopener" id="ctInsta"><span class="rotulo">Instagram</span><span></span></a>
+  </div>
+</div></section>
+
+<section class="fim">
+  <img src="fotos/regiao-castelo-muralha.jpg" alt="" class="" loading="lazy" style="object-position:center 50%">
+  <div class="wrap rv">
+    <h2 data-i="fim"></h2>
+    <a class="pill areia" href="#reserva" data-i="cta"></a>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <span>&copy; 2026 Casa Fonte da Serra</span>
+  <span data-i="rodape"></span>
+</div></footer>
+
+<div class="demo">
+  <span data-i="faixa"></span>
+  <a class="pill" href="https://wa.me/5551991234155?text=Oi%20Bernardo%2C%20vi%20o%20site%20demo%20de%20Casa%20Fonte%20da%20Serra.%20Quero%20conversar." data-i="faixa_cta"></a>
+</div>
+
+<div class="visor" id="visor" role="dialog" aria-modal="true">
+  <button type="button" class="fechar" aria-label="fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button type="button" class="ant" aria-label="anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg></button>
+  <img alt="">
+  <button type="button" class="prox" aria-label="proxima"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></button>
+  <span class="conta"></span>
+</div>
+
+<script>
+var I18N = {"pt":{"tagline":"Uma casa com vista, em Abrantes","sobre":"A Casa Fonte da Serra fica em Abrantes. Alojamento local para quem visita a região.","exp":[{"titulo":"Localização em Abrantes","texto":"Ponto de partida para conhecer a cidade e os arredores."},{"titulo":"Para descansar","texto":"Quartos pensados para descansar depois de um dia de passeio."},{"titulo":"Ambiente familiar","texto":"Atendimento próximo, pensado para quem vem de fora."}],"cta":"Reservar estadia"},"en":{"tagline":"A house with a view, in Abrantes","sobre":"Casa Fonte da Serra is located in Abrantes. Holiday accommodation for visitors to the region.","exp":[{"titulo":"Location in Abrantes","texto":"A base for exploring the town and the surrounding area."},{"titulo":"Time to rest","texto":"Rooms designed for rest after a day out."},{"titulo":"Personal service","texto":"Close attention to guests coming from abroad."}],"cta":"Book your stay"},"es":{"tagline":"Una casa con vistas, en Abrantes","sobre":"Casa Fonte da Serra está en Abrantes. Alojamiento turístico para quienes visitan la región.","exp":[{"titulo":"Ubicación en Abrantes","texto":"Punto de partida para conocer la ciudad y sus alrededores."},{"titulo":"Para descansar","texto":"Habitaciones pensadas para descansar tras un día de paseo."},{"titulo":"Trato cercano","texto":"Atención personalizada para quienes llegan del extranjero."}],"cta":"Reservar estancia"}};
+var FOTOS = ["alpendre-luzes.jpg","casa-branca.jpg","patio-flores.jpg","palmeira-rio.jpg","churrasqueira.jpg","terraco-vista.jpg","caminho-tijolo.jpg","patio-pergola.jpg","jardim.jpg","anexo-vidro.jpg"];
+var REGIAO = {"destaques":[{"nome":"Castelo de Abrantes","pt":"Fortaleza no ponto mais alto da cidade, com vista larga sobre o Tejo.","en":"A fortress on the highest point of town, with wide views over the Tagus.","es":"Fortaleza en el punto más alto de la ciudad, con amplias vistas sobre el Tajo."},{"nome":"Castelo de Almourol","pt":"Castelo templário numa ilha no meio do Tejo, junto a Vila Nova da Barquinha.","en":"A Templar castle on an island in the middle of the Tagus, near Vila Nova da Barquinha.","es":"Castillo templario en una isla en medio del Tajo, junto a Vila Nova da Barquinha."},{"nome":"Constância","pt":"Vila onde o Zêzere se encontra com o Tejo, ligada a Camões.","en":"The village where the Zêzere meets the Tagus, linked to the poet Camões.","es":"Pueblo donde el Zêzere se une al Tajo, ligado al poeta Camões."},{"nome":"Tomar e o Convento de Cristo","pt":"A cidade dos Templários, com o Convento de Cristo, Património Mundial.","en":"The Templar town, with the Convent of Christ, a World Heritage Site.","es":"La ciudad de los Templarios, con el Convento de Cristo, Patrimonio Mundial."}]};
+var FOTOS_ORIGEM = "proprias";
+var WA_NEGOCIO = "https://wa.me/351916871805";
+var FIXO = {
+  pt:{m_fotos:'Fotos',m_regiao:'Região',m_reserva:'Reservar',m_contato:'Contacto',ver_fotos:'Ver fotos',
+      v_titulo:'Reserva direta',v1:'Fale com quem cuida do lugar',v2:'Resposta rápida pelo WhatsApp',v3:'Site em português, inglês e espanhol',
+      t_exp:'A estadia',h_exp:'O que faz daqui um bom sítio para ficar',t_gal:'Fotos',h_gal:'Por dentro e por perto',
+      t_regiao:'A região',h_regiao:'O que há à volta',s_regiao:'Os lugares que valem o passeio, a poucos minutos daqui.',ver_mapa:'Abrir no mapa',
+      t_res:'Reservar',h_res:'Consulte a sua data',s_res:'Sem intermediários e sem comissão de plataforma. Fale diretamente com quem recebe.',
+      p1:'Escolha as datas e quantas pessoas vêm.',p2:'A mensagem sai pronta no WhatsApp.',p3:'A equipa confirma a disponibilidade e o preço.',
+      f_titulo:'Disponibilidade',f_chegada:'Chegada',f_saida:'Saída',f_hospedes:'Hóspedes',f_obs:'Alguma observação',f_enviar:'Consultar no WhatsApp',f_aviso:'Nada é cobrado nesta etapa.',
+      f_datas:'Escolha a chegada e a saída.',
+      t_contato:'Contacto',h_contato:'Fale connosco',t_end:'Endereço',t_tel:'WhatsApp',
+      fim:'A sua próxima viagem começa com uma mensagem.',
+      rodape_proprias:'Demonstração criada pela 27LAB com fotos da casa e da região (Wikimedia Commons e Flickr, licenças CC BY e CC BY-SA). Página não indexada.',
+      rodape_cidade:'Demonstração criada pela 27LAB com fotos da região: nem toda foto é do local (algumas do Wikimedia Commons, licenças CC). Página não indexada.',
+      nota_fotos_cidade:'Fotos de exemplo da região. No site definitivo entram as fotos do seu espaço.',
+      faixa:'Demonstração feita pela 27LAB para o dono do negócio.',faixa_cta:'Quero este site',
+      msg:'Olá! Vi o site e quero consultar disponibilidade.\nChegada: {c}\nSaída: {s}\nHóspedes: {h}{o}'},
+  en:{m_fotos:'Photos',m_regiao:'Area',m_reserva:'Book',m_contato:'Contact',ver_fotos:'See photos',
+      v_titulo:'Direct booking',v1:'Talk to the people who run it',v2:'Fast reply on WhatsApp',v3:'Site in English, Spanish and Portuguese',
+      t_exp:'The stay',h_exp:'What makes this a good place to stay',t_gal:'Photos',h_gal:'Inside and around',
+      t_regiao:'The area',h_regiao:'What is around',s_regiao:'The spots worth the trip, a few minutes from here.',ver_mapa:'Open in maps',
+      t_res:'Book',h_res:'Check your dates',s_res:'No middleman and no platform fee. You talk directly to your hosts.',
+      p1:'Pick your dates and how many are coming.',p2:'The message is ready on WhatsApp.',p3:'The team confirms availability and price.',
+      f_titulo:'Availability',f_chegada:'Check in',f_saida:'Check out',f_hospedes:'Guests',f_obs:'Anything we should know',f_enviar:'Ask on WhatsApp',f_aviso:'Nothing is charged at this step.',
+      f_datas:'Pick check in and check out.',
+      t_contato:'Contact',h_contato:'Get in touch',t_end:'Address',t_tel:'WhatsApp',
+      fim:'Your next trip starts with one message.',
+      rodape_proprias:'Demo created by 27LAB with photos of the house and the area (Wikimedia Commons and Flickr, CC BY and CC BY-SA licences). Not indexed.',
+      rodape_cidade:'Demo created by 27LAB with photos of the area: not every photo is of this property (some from Wikimedia Commons, CC licenses). Not indexed.',
+      nota_fotos_cidade:'Sample photos of the area. The final site uses photos of your own place.',
+      faixa:'Demo built by 27LAB for the business owner.',faixa_cta:'I want this site',
+      msg:'Hi! I saw your website and would like to check availability.\nCheck in: {c}\nCheck out: {s}\nGuests: {h}{o}'},
+  es:{m_fotos:'Fotos',m_regiao:'Zona',m_reserva:'Reservar',m_contato:'Contacto',ver_fotos:'Ver fotos',
+      v_titulo:'Reserva directa',v1:'Habla con quien cuida el lugar',v2:'Respuesta rápida por WhatsApp',v3:'Web en español, inglés y portugués',
+      t_exp:'La estancia',h_exp:'Lo que hace de este un buen lugar para quedarse',t_gal:'Fotos',h_gal:'Por dentro y alrededor',
+      t_regiao:'La zona',h_regiao:'Qué hay alrededor',s_regiao:'Los lugares que merecen la visita, a pocos minutos de aquí.',ver_mapa:'Abrir en el mapa',
+      t_res:'Reservar',h_res:'Consulta tu fecha',s_res:'Sin intermediarios y sin comisión de plataforma. Hablas directo con quien te recibe.',
+      p1:'Elige las fechas y cuántas personas vienen.',p2:'El mensaje sale listo en WhatsApp.',p3:'El equipo confirma disponibilidad y precio.',
+      f_titulo:'Disponibilidad',f_chegada:'Llegada',f_saida:'Salida',f_hospedes:'Huéspedes',f_obs:'Algo que debamos saber',f_enviar:'Consultar por WhatsApp',f_aviso:'No se cobra nada en este paso.',
+      f_datas:'Elige la llegada y la salida.',
+      t_contato:'Contacto',h_contato:'Escríbenos',t_end:'Dirección',t_tel:'WhatsApp',
+      fim:'Tu próximo viaje empieza con un mensaje.',
+      rodape_proprias:'Demostración creada por 27LAB con fotos de la casa y de la zona (Wikimedia Commons y Flickr, licencias CC BY y CC BY-SA). Página no indexada.',
+      rodape_cidade:'Demostración creada por 27LAB con fotos de la zona: no toda foto es del lugar (algunas de Wikimedia Commons, licencias CC). Página no indexada.',
+      nota_fotos_cidade:'Fotos de muestra de la zona. En la web definitiva van las fotos de vuestro espacio.',
+      faixa:'Demostración hecha por 27LAB para el dueño del negocio.',faixa_cta:'Quiero esta web',
+      msg:'¡Hola! Vi la web y quiero consultar disponibilidad.\nLlegada: {c}\nSalida: {s}\nHuéspedes: {h}{o}'}
+};
+var LANG = 'pt';
+var ICONE_MAIS = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg>';
+
+/* paleta por negocio: o mesmo nome sempre cai na mesma, ?p= forca pra conferir */
+(function(){
+  var forc = (location.search.match(/[?&]p=(kera|floresta)/) || [])[1];
+  var nome = document.title, h = 0;
+  for (var i = 0; i < nome.length; i++) h = (h * 31 + nome.charCodeAt(i)) >>> 0;
+  document.body.classList.add('p-floresta');
+})();
+
+/* ---------- textos ---------- */
+function aplicar(l){
+  LANG = l;
+  var c = I18N[l] || I18N.pt, f = FIXO[l];
+  var m = {tagline:c.tagline, sobre:c.sobre, cta:c.cta, exp0t:c.exp[0].titulo, exp0x:c.exp[0].texto,
+           exp1t:c.exp[1].titulo, exp1x:c.exp[1].texto, exp2t:c.exp[2].titulo, exp2x:c.exp[2].texto};
+  for (var k in f) if (typeof f[k] === 'string') m[k] = f[k];
+  m.rodape = FOTOS_ORIGEM === 'cidade' ? f.rodape_cidade : f.rodape_proprias;
+  m.nota_fotos = FOTOS_ORIGEM === 'cidade' ? f.nota_fotos_cidade : '';
+  document.querySelectorAll('[data-i]').forEach(function(el){ var v = m[el.getAttribute('data-i')]; if (typeof v === 'string') el.textContent = v; });
+  document.querySelectorAll('.idiomas button').forEach(function(b){ b.classList.toggle('on', b.getAttribute('data-l') === l); });
+  document.documentElement.lang = l === 'pt' ? 'pt-BR' : l;
+  montarRegiao(l);
+}
+document.querySelectorAll('.idiomas button').forEach(function(b){ b.addEventListener('click', function(){ aplicar(b.getAttribute('data-l')); }); });
+
+/* ---------- contatos: esconde o que nao existe ---------- */
+(function(){
+  var tel = document.getElementById('ctTel'), mail = document.getElementById('ctMail'), insta = document.getElementById('ctInsta');
+  if (!tel.textContent.replace(/WhatsApp/i, '').trim() || WA_NEGOCIO.indexOf('wa.me') < 0) tel.classList.add('hide');
+  if (!mail.getAttribute('href').replace('mailto:', '')) mail.classList.add('hide');
+  if (insta.getAttribute('href') !== '#') insta.classList.remove('hide');
+})();
+
+/* ---------- mosaico + visor ---------- */
+var mosaico = document.getElementById('mosaico'), visor = document.getElementById('visor'), atual = 0;
+FOTOS.forEach(function(n, i){
+  var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'foto ' + (i + 1));
+  var im = document.createElement('img'); im.src = 'fotos/' + n; im.alt = 'Casa Fonte da Serra'; im.loading = 'lazy'; b.className = 'revela';
+  b.appendChild(im);
+  if (false) { var s = document.createElement('span'); s.className = 'mais'; s.textContent = '+' + (FOTOS.length - 7); b.appendChild(s); }
+  b.addEventListener('click', function(){ abrir(i); });
+  mosaico.appendChild(b);
+});
+function abrir(i){ atual = (i + FOTOS.length) % FOTOS.length; visor.querySelector('img').src = 'fotos/' + FOTOS[atual]; visor.querySelector('.conta').textContent = (atual + 1) + ' / ' + FOTOS.length; visor.classList.add('on'); }
+function fechar(){ visor.classList.remove('on'); }
+visor.querySelector('.fechar').addEventListener('click', fechar);
+visor.querySelector('.ant').addEventListener('click', function(){ abrir(atual - 1); });
+visor.querySelector('.prox').addEventListener('click', function(){ abrir(atual + 1); });
+visor.addEventListener('click', function(e){ if (e.target === visor) fechar(); });
+addEventListener('keydown', function(e){ if (!visor.classList.contains('on')) return; if (e.key === 'Escape') fechar(); if (e.key === 'ArrowLeft') abrir(atual - 1); if (e.key === 'ArrowRight') abrir(atual + 1); });
+
+/* ---------- regiao: lugares que abrem ---------- */
+function montarRegiao(l){
+  var sec = document.getElementById('regiao'), box = document.getElementById('lugares');
+  var dest = (REGIAO && REGIAO.destaques) || [];
+  if (!dest.length) { box.parentNode.classList.add('hide'); document.querySelector('.regiao-grade').style.gridTemplateColumns = '1fr'; return; }
+  box.innerHTML = '';
+  dest.forEach(function(d, i){
+    var li = document.createElement('li'); li.className = 'lugar' + (i === 0 ? ' aberto' : '');
+    var b = document.createElement('button'); b.type = 'button';
+    var n = document.createElement('span'); n.className = 'n'; n.textContent = String(i + 1).padStart(2, '0');
+    var nm = document.createElement('span'); nm.className = 'nome'; nm.textContent = d.nome;
+    var mais = document.createElement('span'); mais.className = 'mais'; mais.innerHTML = ICONE_MAIS;
+    b.appendChild(n); b.appendChild(nm); b.appendChild(mais);
+    var t = document.createElement('div'); t.className = 'txt';
+    var dv = document.createElement('div'); var p = document.createElement('p'); p.textContent = d[l] || d.pt || '';
+    dv.appendChild(p); t.appendChild(dv);
+    b.addEventListener('click', function(){ li.classList.toggle('aberto'); });
+    li.appendChild(b); li.appendChild(t); box.appendChild(li);
+  });
+  var nota = document.getElementById('nota'), txt = (REGIAO.nota && (REGIAO.nota[l] || REGIAO.nota.pt)) || '';
+  nota.querySelector('span').textContent = txt;
+  nota.classList.toggle('hide', !txt);
+}
+
+/* ---------- consulta: vira mensagem pronta no WhatsApp (ou email) do negocio ---------- */
+(function(){
+  var qtd = document.getElementById('qtd'), n = 2;
+  document.getElementById('menos').addEventListener('click', function(){ n = Math.max(1, n - 1); qtd.textContent = n; });
+  document.getElementById('mais').addEventListener('click', function(){ n = Math.min(20, n + 1); qtd.textContent = n; });
+  var hoje = new Date().toISOString().slice(0, 10), ch = document.getElementById('chegada'), sa = document.getElementById('saida');
+  ch.min = hoje; sa.min = hoje;
+  ch.addEventListener('change', function(){ sa.min = ch.value || hoje; if (sa.value && sa.value <= ch.value) sa.value = ''; });
+  function dataLocal(v){ if (!v) return ''; var p = v.split('-'); return p[2] + '/' + p[1] + '/' + p[0]; }
+  document.getElementById('consulta').addEventListener('submit', function(e){
+    e.preventDefault();
+    var f = FIXO[LANG];
+    if (!ch.value || !sa.value) { ch.reportValidity(); return; }
+    var obs = document.getElementById('obs').value.trim();
+    var msg = f.msg.replace('{c}', dataLocal(ch.value)).replace('{s}', dataLocal(sa.value)).replace('{h}', n).replace('{o}', obs ? '\n' + obs : '');
+    var mail = document.getElementById('ctMail').getAttribute('href');
+    var url = WA_NEGOCIO.indexOf('wa.me') > -1 ? WA_NEGOCIO + '?text=' + encodeURIComponent(msg)
+      : (mail !== 'mailto:' ? mail + '?subject=' + encodeURIComponent(f.f_titulo + ' | ' + document.title) + '&body=' + encodeURIComponent(msg) : '#contato');
+    window.open(url, '_blank', 'noopener');
+  });
+})();
+
+/* ---------- menu que fica solido fora da capa ---------- */
+var menu = document.getElementById('menu'), capa = document.getElementById('topo');
+function menuCor(){ menu.classList.toggle('solido', capa.getBoundingClientRect().bottom < 80); }
+addEventListener('scroll', menuCor, {passive:true});
+
+/* ---------- entrada ---------- */
+var reduzido = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if ('IntersectionObserver' in window && !reduzido) {
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+  setTimeout(function(){ document.querySelectorAll('.rv:not(.in)').forEach(function(el){ el.classList.add('in'); }); }, 2500);
+} else {
+  document.querySelectorAll('.rv').forEach(function(el){ el.classList.add('in'); });
+}
+requestAnimationFrame(function(){ capa.classList.add('pronta'); });
+
+var nav = (navigator.language || 'pt').slice(0, 2);
+aplicar(I18N[nav] ? nav : 'pt');
+menuCor();
+</script>
+<script>
+(function(){var m=document.getElementById('mosaico');if(!m)return;var box=document.createElement('div');box.className='setas-fita';
+[['anterior',-1,'M15 6l-6 6 6 6'],['seguinte',1,'M9 6l6 6-6 6']].forEach(function(s){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label',s[0]);
+b.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="'+s[2]+'"/></svg>';
+b.addEventListener('click',function(){m.scrollBy({left:s[1]*m.querySelector('button').offsetWidth*1.05,behavior:'smooth'});});box.appendChild(b);});
+m.parentNode.insertBefore(box,m.nextSibling);})();
+(function(){var els=document.querySelectorAll('.revela');if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('in')});return;}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.08});els.forEach(function(e){io.observe(e)});})();
+</script>
+<script>
+/* textos do bloco do video nos 3 idiomas */
+(function(){
+  var T={pt:{leg_tejo:'Rio Tejo em Abrantes',h_regiao:'Abrantes e arredores',s_regiao:'O castelo, o Tejo e as vilas históricas da região.',h_video:'A casa em vídeo',s_video:'Uma volta pelo exterior da casa e pelo jardim, gravada no local.'},
+         en:{leg_tejo:'The Tagus in Abrantes',h_regiao:'Abrantes and around',s_regiao:'The castle, the Tagus and the historic towns of the region.',h_video:'The house on video',s_video:'A walk around the outside of the house and the garden, filmed on site.'},
+         es:{leg_tejo:'El Tajo en Abrantes',h_regiao:'Abrantes y alrededores',s_regiao:'El castillo, el Tajo y los pueblos históricos de la región.',h_video:'La casa en vídeo',s_video:'Un paseo por el exterior de la casa y el jardín, grabado en el lugar.'}};
+  for(var l in T) for(var k in T[l]) FIXO[l][k]=T[l][k];
+  aplicar(LANG);
+  /* capa: casa, castelo e Tejo em crossfade lento (8 s cada, 2 s de transicao). Parado se a pessoa pediu menos movimento. */
+  var capa=document.querySelector('.capa'),img0=capa&&capa.querySelector('img');
+  if(img0){
+    var fontes=[['fotos/regiao-tejo-alvega.jpg','center 55%'],['fotos/casa-alpendre.jpg','center 45%']];
+    var slides=[img0];img0.classList.add('slide','on');
+    fontes.forEach(function(f){var im=document.createElement('img');im.className='slide';im.alt='';im.src=f[0];im.style.objectPosition=f[1];im.loading='eager';capa.insertBefore(im,slides[slides.length-1].nextSibling);slides.push(im);});
+    if(!matchMedia('(prefers-reduced-motion: reduce)').matches){var at=0;setInterval(function(){if(document.hidden)return;slides[at].classList.remove('on');at=(at+1)%slides.length;slides[at].classList.add('on');},8000);}
+  }
+  /* o video grande pausa quando sai da tela */
+  var f=document.getElementById('filme');
+  if(f&&'IntersectionObserver' in window)new IntersectionObserver(function(es){if(!es[0].isIntersecting&&!f.paused)f.pause();}).observe(f);
+})();
+</script>
+</body>
+</html>
